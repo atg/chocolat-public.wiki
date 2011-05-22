@@ -27,8 +27,6 @@ A P(m<sub>i</sub>) is inversely proportional to X. The smaller X is, the closer 
 
 So this is what we have to work with:
 
-So this is what we have to work with:
-
     M_i              the length of the ith matche
     N                the number of matches in our list
     P                the total size of our "population". The total number of vaguely relevant items in our database, basically
