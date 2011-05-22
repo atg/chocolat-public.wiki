@@ -29,6 +29,6 @@ So this is what we have to work with:
 
     M_i              the length of the ith match
     N                the number of matches in our list
-    P                the total size of our "population". The total number of vaguely relevant items in our database, basically
+    P                the total size of our "population". Importantly, this is **not** dependent on the query string!!! The total number of vaguely relevant items in our database, basically.
     F                the "fold" -- how many items get shown in one go. Might be an idea to make this variable at some point... (but that's nothing to do with any of the other material on this page!)
     Q                the length of the query string (the word fragment that the user currently has their cursor next to)
