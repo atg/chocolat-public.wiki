@@ -22,3 +22,14 @@ It's best to view this as a function of the match string and the query string. W
 Let M be the length of the match string, and let Q be the length of the query string. Let's assume we're just doing prefix matching and so Q < M. Let's define X = M - Q.
 
 A P(m<sub>i</sub>) is inversely proportional to X. The smaller X is, the closer we are to a full match (at X = 0), which should obviously have P(m<sub>i</sub>) = 1. The larger X is, the more uncertain we are.
+
+## What we have to work with
+
+So this is what we have to work with:
+
+   M<sub>i</sub>    the length of the <i>i</i> th matche
+   N                the number of matches in our list
+   P                the total size of our "population". The total number of vaguely relevant items in our database, basically
+   F                the "fold" -- how many items get shown in one go. Might be an idea to make this variable at some point... (but that's nothing to do with any of the other material on this page!)
+   Q                the length of the query string (the word fragment that the user currently has their cursor next to)
+
