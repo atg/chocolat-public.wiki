@@ -13,6 +13,12 @@ where <i>m<sub>i</sub></i> is the <i>i</i> th match in the code completion list.
 
 ## More Concrete Observations
 
-The number of matches in the list is a rough (but useful) indicator. The converse is more intuitive: if there's a lot of matches, then the probability that any *one* of them is the correct one is perhaps going to be small (we have to be careful here since, as stated earlier, those matches below the fold are rather useless.
+The number of matches in the list divided by the number of possible items in total is a rough (but useful) indicator. The converse is more intuitive: if there's a lot of matches, then the probability that any *one* of them is the correct one is perhaps going to be small (we have to be careful here since, as stated earlier, those matches below the fold are rather useless.
 
-We can refine this by taking the number of matches in the list *divided by the number of possible items in total*.
+## P(m<sub>i</sub>)
+
+It's best to view this as a function of the match string and the query string. Without knowing anything about the characters themselves, just the lengths of the strings reveal an awful lot.
+
+Let M be the length of the match string, and let Q be the length of the query string. Let's assume we're just doing prefix matching and so Q < M. Let's define X = M - Q.
+
+A P(m<sub>i</sub>) is inversely proportional to X. The smaller X is, the closer we are to a full match (at X = 0), which should obviously have P(m<sub>i</sub>) = 1. The larger X is, the more uncertain we are.
