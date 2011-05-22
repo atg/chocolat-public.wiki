@@ -15,4 +15,4 @@ where <i>m<sub>i</sub></i> is the <i>i</i> th match in the code completion list.
 
 The number of matches in the list is a rough (but useful) indicator. The converse is more intuitive: if there's a lot of matches, then the probability that any *one* of them is the correct one is perhaps going to be small (we have to be careful here since, as stated earlier, those matches below the fold are rather useless.
 
-We can 
+We can refine this by taking the number of matches in the list *divided by the number of possible items in total*.
