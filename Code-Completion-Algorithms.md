@@ -27,9 +27,10 @@ A P(m<sub>i</sub>) is inversely proportional to X. The smaller X is, the closer 
 
 So this is what we have to work with:
 
-   M<sub>i</sub>    the length of the <i>i</i> th matche
-   N                the number of matches in our list
-   P                the total size of our "population". The total number of vaguely relevant items in our database, basically
-   F                the "fold" -- how many items get shown in one go. Might be an idea to make this variable at some point... (but that's nothing to do with any of the other material on this page!)
-   Q                the length of the query string (the word fragment that the user currently has their cursor next to)
+So this is what we have to work with:
 
+    M_i              the length of the ith matche
+    N                the number of matches in our list
+    P                the total size of our "population". The total number of vaguely relevant items in our database, basically
+    F                the "fold" -- how many items get shown in one go. Might be an idea to make this variable at some point... (but that's nothing to do with any of the other material on this page!)
+    Q                the length of the query string (the word fragment that the user currently has their cursor next to)
