@@ -4,7 +4,7 @@ Trying to think of an algorithm for deciding whether or not to show code complet
 
 Abstractly, this probability is
 
-![\sum_{i}{{P(m_i)}\over{f(i)}}](http://rogercortesi.com/eqn/tempimagedir/eqn4916.png)
+\[\sum_{i}{{P(m_i)}\over{f(i)}}\]
 
 where <i>m<sub>i</sub></i> is the <i>i</i> th match in the code completion list.
 
