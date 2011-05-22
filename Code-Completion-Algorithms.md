@@ -25,7 +25,7 @@ A P(m<sub>i</sub>) is inversely proportional to X. The smaller X is, the closer 
 
 ## What we have to work with
 
-So this is what we have to work with:
+So this is what we have to work with. Any solution should probably use all of them (`N` might only get used as an upper bound in a summation, but that counts!).
 
     M_i              the length of the ith match
     N                the number of matches in our list
