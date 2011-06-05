@@ -7,3 +7,6 @@ List all your broken snippets here, along with how they're not working:
     Wrong Output: Python defs
     Misc: Python Try/Except/Else/Finally - after second tab stop, insertion point runs away.
     Misc: Python all the try/except snippets - after last tab stop, a tab deletes selected text
+    Misc: HTML Body after second tab, insertion point flees
+    Not Working: HTML br - crtl-return inserts normal newline, not a <br> tag
+    Misc: HTML div, second tab stop is in the wrong point
