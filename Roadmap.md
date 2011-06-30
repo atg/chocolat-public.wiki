@@ -1,4 +1,4 @@
-We're following a roadmap not so different from Minecraft. Instead of adding features during Alpha and making it stable during Beta, we're doing it backwards and making it stable during Alpha *then* adding features during an (extended) Beta.
+We're following a roadmap not so different from Minecraft. Instead of adding features during `Alpha` and making it stable during `Beta`, we're doing it backwards and making it stable during `Alpha` *then* adding features during an (extended) `Beta`.
 
 * **Pre-Alpha** (5 people)<br>&nbsp;&nbsp;&nbsp;&nbsp;Very buggy, mostly unusable.<br><br>
 *Feature-freeze begins*<br><br>
