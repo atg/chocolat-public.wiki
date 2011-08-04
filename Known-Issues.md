@@ -2,4 +2,4 @@
 
 - Some snippets are broken, please list them here: https://github.com/fileability/chocolat-public/wiki/Broken-Snippets
 
--CJK character support is broken
+- CJK character support is broken
