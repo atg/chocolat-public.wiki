@@ -1,0 +1,1 @@
+- Syntax highlighting for some languages is buggy or not working (e.g. Markdown, Scala)
