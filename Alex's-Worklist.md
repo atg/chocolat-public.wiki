@@ -4,5 +4,6 @@
 * Slowness
   * recomputeCache:
   * rehighlightRange:
+* Navigation
 * Library
 * Indexing
