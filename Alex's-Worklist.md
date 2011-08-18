@@ -8,6 +8,7 @@
   * Indentation
 * Navigation
   * Refreshing the source list if a dir changes
+  * Refreshing chocolat if a file changes
 * Library
 * Snippets
 * Indexing
