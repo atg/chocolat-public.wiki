@@ -4,6 +4,9 @@
 * Slowness
   * recomputeCache:
   * rehighlightRange:
+* Editing
+  * Indentation
 * Navigation
 * Library
+* Snippets
 * Indexing
