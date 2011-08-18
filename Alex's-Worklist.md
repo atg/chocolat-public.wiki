@@ -7,6 +7,7 @@
 * Editing
   * Indentation
 * Navigation
+  * Refreshing the source list if a dir changes
 * Library
 * Snippets
 * Indexing
