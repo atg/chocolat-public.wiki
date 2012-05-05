@@ -1,3 +1,3 @@
-Welcome to the chocolat-public wiki!
+# Welcome to the chocolat-public wiki!
 
 Once again with the haxoring.
